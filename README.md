@@ -1,0 +1,20 @@
+# Debug Doctor Workbook
+
+Real tech problems. Practical advice.
+
+I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your notes and give it a try before opening the example. You can work on paper or use Python 3 for the coding exercises. No account, download or follow required.
+
+## Choose an exercise
+
+1. [Build a bill splitter from scratch](01.md)
+2. [Set a family tech support boundary](02.md)
+3. [Review a discount calculator](03.md)
+4. [Find the missing setup step](04.md)
+5. [Decide whether to split a service](05.md)
+6. [Keep a developer confidence journal](06.md)
+7. [Make room for a life away from coding](07.md)
+8. [Rebuild confidence after a bug](08.md)
+
+These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
+
+[Follow Franz on GitHub](https://github.com/franznoel)
