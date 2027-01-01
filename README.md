@@ -20,6 +20,8 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 
 **Episode 12** · [Turn a story into test steps](12.md)
 
+**Episode 13** · [Test both paths through your agent](13.md)
+
 **Episode 15** · [Run your first Docker container](15.md)
 
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
