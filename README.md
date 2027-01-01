@@ -15,6 +15,11 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 7. [Make room for a life away from coding](07.md)
 8. [Rebuild confidence after a bug](08.md)
 
+9. [Choose what to build](09.md)
+10. [Write a bug report skill](10.md)
+
+**Episode 12** · [Turn a story into test steps](12.md)
+
 **Episode 15** · [Run your first Docker container](15.md)
 
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
