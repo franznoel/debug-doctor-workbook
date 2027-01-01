@@ -2,7 +2,7 @@
 
 Real tech problems. Practical advice.
 
-I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your notes and give it a try before opening the example. You can work on paper or use Python 3 for the coding exercises. No account, download or follow required.
+I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your notes and give it a try before opening the example. You can work on paper or use Python 3 for the coding exercises. You can read every exercise for free. The hands-on Docker exercise requires Docker and an image download.
 
 ## Choose an exercise
 
@@ -14,6 +14,8 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 6. [Keep a developer confidence journal](06.md)
 7. [Make room for a life away from coding](07.md)
 8. [Rebuild confidence after a bug](08.md)
+
+**Episode 15** · [Run your first Docker container](15.md)
 
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
 
