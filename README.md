@@ -26,6 +26,8 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 
 **Episode 16** · [Two taps, one order](16.md)
 
+**Episode 17** · [Check every résumé claim](17.md)
+
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
 
 [Follow Franz on GitHub](https://github.com/franznoel)
