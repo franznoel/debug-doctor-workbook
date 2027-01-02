@@ -30,6 +30,10 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 
 **Episode 18** · [Keep each lunch with its owner](18.md)
 
+**Episode 19** · [Choose the right file for print](19.md)
+
+**Episode 20** · [Audition two microphones](20.md)
+
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
 
 [Follow Franz on GitHub](https://github.com/franznoel)
