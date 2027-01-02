@@ -24,6 +24,8 @@ I’m Franz, your Debug Doctor. Pick an episode, copy the prompts into your note
 
 **Episode 15** · [Run your first Docker container](15.md)
 
+**Episode 16** · [Two taps, one order](16.md)
+
 These scenarios are fictional. Keep your notes private and use made-up data. The reflection pages offer peer support.
 
 [Follow Franz on GitHub](https://github.com/franznoel)
